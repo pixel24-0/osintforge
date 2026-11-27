@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-22.04, ubuntu-24.04]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Offline test suite (20 tests)
+        run: python3 tests/run_tests.py
+
+      - name: Module registry vs files
+        run: |
+          python3 - <<'EOF'
+          from modules.registry import MODULES
+          import os
+          missing = [n for n, (m, _t, _d) in MODULES.items()
+                     if not os.path.exists(f"modules/{m}.py")]
+          assert not missing, f"missing: {missing}"
+          print(f"{len(MODULES)} modules OK")
+          EOF
+
+      - name: Install smoke (install.sh)
+        run: ./install.sh
