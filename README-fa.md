@@ -82,4 +82,4 @@ osint-subdomains target.ir   # یا هر ماژول مستقیم
 
 ## مجوز
 
-MIT — [LICENSE](LICENSE). نویسنده: Farbod ([@pixel24-0](https://github.com/pixel24-0)).
+MIT — [LICENSE](LICENSE). پروژه: **OSINTForge**.

@@ -8,7 +8,7 @@
 
 **A deep OSINT framework for Kali Linux — 20 live modules, zero dependencies, built for ethical hackers and bug-bounty hunters.** Not a link dump: every module makes real requests, parses real answers and hands back structured findings — plus a unified orchestrator that runs them all and produces a JSON/HTML report.
 
-> 🇮🇷 توضیحات فارسی: [README-fa.md](README-fa.md)
+> <img src="assets/shir-o-khorshid.svg" width="28" alt="Shir-o-Khorshid" valign="middle"> توضیحات فارسی: [README-fa.md](README-fa.md)
 
 ```text
   ▄▄▄  ▄▄▄▖▗▄▖ ▗▄▖ ▟▙ █          OSINTFORGE v1.0
@@ -89,4 +89,4 @@ osint-subdomains target.ir   # or call any module directly
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Author: Farbod ([@pixel24-0](https://github.com/pixel24-0)).
+MIT — see [LICENSE](LICENSE). Project: **OSINTForge**.
